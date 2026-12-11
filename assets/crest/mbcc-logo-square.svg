@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Square high-contrast Antigravity Plugin Logo (~10% safe margin, readable on light & dark cards) -->
+  <rect x="16" y="16" width="128" height="128" fill="#0e0b10" stroke="#9e1d33" stroke-width="3"/>
+  <rect x="23" y="23" width="114" height="114" fill="none" stroke="#8c5876" stroke-width="1" opacity="0.75"/>
+  <!-- Corner L-reticles -->
+  <path d="M16,32 V16 H32 M144,32 V16 H128 M16,128 V144 H32 M144,128 V144 H128" fill="none" stroke="#efeaf0" stroke-width="2.5"/>
+  <!-- Stylized Schorl Split Bipyramid + 4-Petal Blossom Glint -->
+  <polygon points="80,32 104,74 56,74" fill="#18131d" stroke="#dfd3de" stroke-width="2.2"/>
+  <polygon points="80,128 104,86 56,86" fill="#18131d" stroke="#dfd3de" stroke-width="2.2"/>
+  <!-- Crimson ring accent + restrained Schorl core -->
+  <circle cx="80" cy="80" r="9.5" fill="none" stroke="#c82b3f" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="80" cy="80" r="4.5" fill="#6e86e6"/>
+  <circle cx="80" cy="80" r="1.8" fill="#ffffff"/>
+</svg>

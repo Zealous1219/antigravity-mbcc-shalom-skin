@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "enabled": true,
+  "mode": "dark",
+  "chiefCallsign": "CHIEF · SHP-13",
+  "bureauCode": "MBCC-L244",
+  "liaisonCode": "MBCC-S-017",
+  "features": {
+    "bootAnimation": true,
+    "shutdownBlossom": true,
+    "shalomStageStyle": "noir",
+    "voiceBoot": true,
+    "voiceShutdown": true,
+    "voiceIdle": true,
+    "crestWatermark": true,
+    "watermarkOpacity": 0.055,
+    "observatoriumGrid": true,
+    "zeroRadius": true,
+    "sidebarSkin": true,
+    "sidebarSkinOpacity": 0.56,
+    "ambientParticles": "blossom",
+    "audioSfx": true,
+    "floatingDeck": true,
+    "schorlPill": true,
+    "respectReducedMotion": true
+  },
+  "cdp": {
+    "host": "127.0.0.1",
+    "port": 9222,
+    "targetUrlHints": [
+      "antigravity",
+      "workbench",
+      "index.html",
+      "localhost"
+    ]
+  }
+}

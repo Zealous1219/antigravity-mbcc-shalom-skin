@@ -1,0 +1,13 @@
+{
+  "name": "mbcc-shalom-console",
+  "displayName": "MBCC × Shalom 协同终端",
+  "version": "1.0.0",
+  "description": "米诺斯危机管理局（MBCC-L244）× 瑟琳（MBCC-S-017）官方规范 MCP App 协同观测副屏：内置 3D 黑石英旋转核心、克制日常协同旁白、狄斯城六区局内警情态势图与留声机氛围音。",
+  "logo": "assets/logo.svg",
+  "author": "zealous",
+  "suggestedPrompts": [
+    "打开 MBCC 017 协同观测副屏",
+    "查看狄斯城锈河（BR-001）与辛迪加最新局内警情",
+    "将局长代号更新为 CHIEF · SHP-13 并切换黑石英至分析姿态"
+  ]
+}

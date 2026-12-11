@@ -1,0 +1,63 @@
+{
+  "$schemaNote": "3-tier upgrade-resilient selector registry. Never rely on build-hashed CSS module classes. User overrides in config/selectors.user.json take top priority.",
+  "version": "1.0.0",
+  "landmarks": {
+    "appShell": [
+      "#root",
+      "#app",
+      "[data-testid='app-shell']",
+      "[role='application']",
+      "body > div:first-child"
+    ],
+    "leftSidebar": [
+      "[data-testid='sidebar']",
+      "[data-testid='left-sidebar']",
+      "[role='navigation'][aria-label='Sidebar']",
+      "aside[aria-label*='Sidebar' i]",
+      "aside[aria-label*='Navigation' i]",
+      "nav[aria-label*='Primary' i]",
+      "aside:first-of-type",
+      "[role='navigation']"
+    ],
+    "mainCanvas": [
+      "[data-testid='chat-canvas']",
+      "[data-testid='conversation-view']",
+      "main[role='main']",
+      "main",
+      "[role='main']"
+    ],
+    "auxPane": [
+      "[data-testid='aux-pane']",
+      "[data-testid='auxiliary-pane']",
+      "[data-testid='terminals-and-tasks-sidebar']",
+      "aside[aria-label*='Auxiliary' i]",
+      "aside[aria-label*='Inspector' i]",
+      "[role='complementary']",
+      "aside:last-of-type"
+    ],
+    "composer": [
+      "[id='antigravity.agentSidePanelInputBox']",
+      ".surface-composer",
+      "[data-testid='chat-input']",
+      "[data-testid='composer']",
+      "form:has(textarea)",
+      "form:has([contenteditable='true'])",
+      "[role='textbox']"
+    ],
+    "headerBar": [
+      "[data-testid='titlebar']",
+      "[data-testid='top-bar']",
+      "header[role='banner']",
+      "header"
+    ]
+  },
+  "protectedContainers": [
+    "[role='dialog']",
+    "[role='menu']",
+    "[role='listbox']",
+    "[role='tooltip']",
+    "iframe",
+    "canvas.xterm-link-layer",
+    ".monaco-editor"
+  ]
+}

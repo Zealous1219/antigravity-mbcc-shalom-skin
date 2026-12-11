@@ -1,0 +1,16 @@
+# Enforce consistent line endings across Windows / macOS / Linux clones
+* text=auto eol=lf
+
+# Windows batch & PowerShell scripts must keep CRLF (and preserve UTF-8 BOM on .ps1)
+*.cmd   text eol=crlf
+*.bat   text eol=crlf
+*.ps1   text eol=crlf
+
+# Binary media assets (never apply text normalization)
+*.m4a   binary
+*.aac   binary
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.webp  binary
+*.mp4   binary

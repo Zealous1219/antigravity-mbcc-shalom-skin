@@ -1,0 +1,9 @@
+{
+  "$note": "Copy this file to config/selectors.user.json ONLY if an Antigravity update changes layout landmarks. Arrays listed here prepend to selectors.default.json without touching core code.",
+  "landmarks": {
+    "leftSidebar": [],
+    "mainCanvas": [],
+    "auxPane": [],
+    "composer": []
+  }
+}

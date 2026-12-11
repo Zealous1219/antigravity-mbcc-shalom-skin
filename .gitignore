@@ -1,0 +1,49 @@
+# Local agent session records & review notes (never published)
+.workbuddy/
+OPEN_SOURCE_REVIEW.md
+
+# Prototypes & internal dev/handoff process files (local only)
+prototypes/
+AGENTS.md
+V2_CINEMA_HANDOFF.md
+
+# Screen recordings & generated videos
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Assets: track ONLY final production voice & image assets; ignore unused/process files
+assets/crest/*
+!assets/crest/mbcc-crest.svg
+!assets/crest/mbcc-logo-square.svg
+
+assets/maps/*
+!assets/maps/discity-terrain.jpg
+
+assets/user-art/*
+!assets/user-art/README.md
+!assets/user-art/sidebar-skin.jpg
+
+assets/vision/*
+!assets/vision/v2-cinema-layers.json
+
+assets/voice/*
+!assets/voice/Vo_Shalom_yehuaruzhou_specialattention_001.m4a
+!assets/voice/shalom_en_final_freedom.m4a
+!assets/voice/Vo_Shalom_idle_001.m4a
+
+# Build artifacts & local runtime/selector overrides
+packages/cdp-skin-kit/dist/
+packages/mcp-sidecar-app/ui/dist/
+config/selectors.user.json
+config/theme.user.json
+
+# OS, Editor & Dependencies
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.vscode/
+.idea/

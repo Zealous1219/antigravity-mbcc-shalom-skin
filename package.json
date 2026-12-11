@@ -1,0 +1,38 @@
+{
+  "name": "antigravity-mbcc-shalom-skin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Modular, reversible, upgrade-resilient MBCC × Shalom (MBCC-S-017) skin & official MCP App sidecar suite for Google Antigravity.",
+  "author": "zealous",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build:cdp": "node packages/cdp-skin-kit/cdp/build-bundle.mjs",
+    "build:mcp": "node packages/mcp-sidecar-app/ui/build-ui.mjs",
+    "build": "node scripts/cli.mjs build",
+    "test": "node --test tests/*.mjs",
+    "preview": "node scripts/cli.mjs preview",
+    "launch": "node scripts/launch-antigravity-with-skin.mjs",
+    "cdp:dry-run": "node packages/cdp-skin-kit/cdp/cdp-controller.mjs --dry-run",
+    "cdp:apply": "node packages/cdp-skin-kit/cdp/cdp-controller.mjs --apply",
+    "cdp:toggle": "node packages/cdp-skin-kit/cdp/cdp-controller.mjs --toggle",
+    "cdp:restore": "node packages/cdp-skin-kit/cdp/cdp-controller.mjs --restore",
+    "cdp:diagnose": "node packages/cdp-skin-kit/cdp/cdp-controller.mjs --diagnose",
+    "plugin:install:dry-run": "node scripts/cli.mjs plugin-install --dry-run",
+    "plugin:install": "node scripts/cli.mjs plugin-install",
+    "plugin:uninstall:dry-run": "node scripts/cli.mjs plugin-uninstall --dry-run",
+    "plugin:uninstall": "node scripts/cli.mjs plugin-uninstall",
+    "mcp:serve": "node packages/mcp-sidecar-app/server/index.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "mbcc",
+    "shalom",
+    "theme",
+    "mcp-app",
+    "cdp"
+  ],
+  "license": "MIT"
+}
